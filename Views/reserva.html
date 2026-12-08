@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/reserva.css">
+    <script src="../js/reserva.js" defer></script>
+    <title>apartado de reserva</title>
+</head>
+<body>
+    <section id="reserva">
+  <h2>Reservar habitacion</h2>
+
+  <div class="reservaInfo">
+    <p>Bienvenido a nuestro sistema de reservas, complete el formulario a continuación para reservar su habitación.</p>
+  <form id="formReserva">
+    <p id="precioNoche">$120 por noche</p>
+
+    <label for="habitacion">Habitacion</label>
+    <select id="habitacion">
+      <option value="120" data-nombre="Suite Bosque">Suite Bosque ($120)</option>
+      <option value="160" data-nombre="Bungalow Perezoso">Bungalow Perezoso ($160)</option>
+      <option value="95" data-nombre="Habitacion Jardin">Habitacion Jardin ($95)</option>
+    </select>
+
+    <label for="llegada">Llegada</label>
+    <input type="date" id="llegada" required>
+
+    <label for="salida">Salida</label>
+    <input type="date" id="salida" required>
+
+    <label for="huespedes">Huéspedes</label>
+    <select id="huespedes">
+      <option value="1">1 huésped</option>
+      <option value="2" selected>2 huéspedes</option>
+      <option value="3">3 huéspedes</option>
+      <option value="4">4 huéspedes</option>
+    </select>
+
+    <button type="submit">Reservar</button>
+  </form>
+
+  <div id="resumen">
+    <p id="detalle Noches">$120 x 0 noches = $0</p>
+    <p id="detalle Limpieza">Limpieza: $25</p>
+    <p id="detalle Total">Total: $0</p>
+  </div>
+  </div>
+
+  <p id="mensaje"></p>
+</section>
+</body>
+</html>
