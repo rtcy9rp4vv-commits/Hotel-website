@@ -1,0 +1,47 @@
+.logo-hotel {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Tamaño del boton del menu principal */
+.navbar-toggler { 
+    padding: 12px 14px;
+}
+
+/* Img del carrusel principal */
+.imagen-principal {
+  height: 70vh;
+  object-fit: cover;
+}
+.boton-reserva {
+  background-color: #e65100;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.imagen-segunda {
+  height: 75vh;
+  min-height: 450px;
+  background: url("../images/slide2.jpg") center / cover no-repeat;
+}
+
+/* Etiqueta que aparece en la presentación */
+.etiqueta-naranja {
+  background-color: #e65100;
+}
+
+/* Imágenes de las tarjetas */
+.imagen-tarjeta {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Tamaño de las flechas del carrusel de servicios */
+.icono-carrusel {
+  width: 1.2rem;
+  height: 1.2rem;
+}
