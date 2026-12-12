@@ -1,6 +1,6 @@
 body {
     margin: 0;
-    font-size: 18px;
+    font-size: 16px;
 }
 
 .login-contenedor {
@@ -9,7 +9,7 @@ body {
 
 .login-fila {
     margin: 0;
-    min-height: 100vh;
+    min-height: 80vh;
     background-image: url("../img/perezoso.jpg");
     background-size: 70% 100%;
     background-position: right center;
