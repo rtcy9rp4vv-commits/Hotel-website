@@ -1,0 +1,128 @@
+/*colores*/
+:root {
+  --bg: #fff8f8;
+  --text: #040c02;
+  --muted: #010202;
+  --line: #119100;
+  --white: #ffffff;
+  --accent: #31a321;
+}
+
+/*seccion reserva*/
+#reserva {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 20px;
+  background: var(--bg);
+  font-family: "Poppins", sans-serif;
+  color: var(--text);
+}
+
+/*titulo*/
+#reserva h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 24px;
+}
+
+/*contenedor reserva*/
+.reservaInfo {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: start;
+}
+
+/*tarjetas*/
+#formReserva,
+#resumen {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+/*formulario*/
+#formReserva {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/*campos*/
+#formReserva label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+#formReserva input,
+#formReserva select {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--white);
+}
+
+#formReserva input:focus,
+#formReserva select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(49, 163, 33, 0.15);
+}
+
+/*boton*/
+#formReserva button {
+  margin-top: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--white);
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#formReserva button:hover {
+  background: #258218;
+  transform: translateY(-2px);
+}
+
+/*resumen*/
+#resumen p {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+#resumen p:last-child {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/*mensaje*/
+#mensaje {
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+/*responsive*/
+@media (max-width: 768px) {
+  .reservaInfo {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  #formReserva,
+  #resumen {
+    padding: 22px;
+  }
+}

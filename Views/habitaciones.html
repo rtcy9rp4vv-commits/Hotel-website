@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habitaciones | Hotel Mundo De Perezosos</title>
+
+    <!-- Icono de la pestaña -->
+    <link rel="icon" type="image/png" href="Assets/img/logo.png" />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- CSS global y específico -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/servicios.css" />
+    <link rel="stylesheet" href="assets/css/habitaciones.css" />
+  </head>
+
+  <body class="bg-white">
+    <!-- Encabezado -->
+    <nav class="navbar navbar-light bg-white sticky-top shadow-sm">
+      <div class="container-fluid px-3">
+        <!-- Logo del Nav -->
+        <a class="navbar-brand py-1" href="index.html">
+          <img
+            src="Assets/img/logo2.png"
+            alt="Hotel Mundo De Perezosos"
+            class="logo-hotel"
+          />
+        </a>
+
+        <!-- Boton del menu tipo hamburguesa -->
+        <button
+          class="navbar-toggler border border-2 border-dark rounded-2"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a
+                class="nav-link active fw-semibold text-verde"
+                href="habitaciones.html"
+              >
+                Habitaciones
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="servicios.html">
+                Servicios
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="contacto.html">
+                Contacto
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="reserva.html">
+                Reserva
+              </a>
+            </li>
+
+            <!-- Acceso para el administrador -->
+            <li class="nav-item ms-lg-3">
+              <a class="nav-link text-muted small" href="login.html">
+                <i class="fa-solid fa-lock me-1"></i>Acceso Admin
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Encabezado de sección -->
+    <header class="bg-light py-5 border-bottom">
+      <div class="container text-center">
+        <span
+          class="badge bg-success-subtle text-success border border-success-subtle mb-2 px-3 py-2 fw-semibold text-uppercase"
+        >
+          Habitaciones
+        </span>
+        <h1 class="display-5 fw-bold text-verde mb-2">
+          Nuestras Habitaciones
+        </h1>
+        <p class="text-muted mx-auto mb-0 subtitulo-habitaciones">
+          Conoce nuestras opciones de alojamiento en La Fortuna, filtra por tipo
+          o precio y mira más fotos de cada habitación.
+        </p>
+      </div>
+    </header>
+
+    <!-- Filtros y Catálogo -->
+    <main class="py-5">
+      <div class="container">
+        <!-- Barra de filtros interactivos -->
+        <div class="card border-0 shadow-sm rounded-4 p-3 p-md-4 mb-5 bg-light">
+          <div class="row g-3 align-items-end">
+            <div class="col-md-5">
+              <label for="filtroTipo" class="form-label fw-semibold text-dark small mb-1">
+                Tipo de habitación
+              </label>
+              <select id="filtroTipo" class="form-select rounded-3">
+                <option value="todos" selected>Todas las habitaciones</option>
+                <option value="suite-bosque">Suite Bosque</option>
+                <option value="bungalow-perezoso">Bungalow Perezoso</option>
+                <option value="habitacion-jardin">Habitacion Jardin</option>
+              </select>
+            </div>
+
+            <div class="col-md-5">
+              <label for="filtroPrecio" class="form-label fw-semibold text-dark small mb-1">
+                Precio máximo por noche
+              </label>
+              <select id="filtroPrecio" class="form-select rounded-3">
+                <option value="todos" selected>Cualquier precio</option>
+                <option value="100">Hasta $100 por noche</option>
+                <option value="130">Hasta $130 por noche</option>
+                <option value="170">Hasta $170 por noche</option>
+              </select>
+            </div>
+
+            <div class="col-md-2 d-grid">
+              <button
+                type="button"
+                id="btnLimpiarFiltros"
+                class="btn btn-outline-secondary rounded-3"
+              >
+                Limpiar
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid de habitaciones -->
+        <div class="row g-4" id="catalogoHabitaciones">
+          <!-- Suite Bosque -->
+          <div
+            class="col-lg-4 col-md-6 habitacion-item"
+            data-tipo="suite-bosque"
+            data-precio="120"
+          >
+            <article class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden tarjeta-habitacion">
+              <img
+                src="assets/images/card-habitaciones.jpg"
+                class="card-img-top imagen-tarjeta img-galeria-trigger"
+                alt="Suite Bosque"
+                data-galeria="suite-bosque"
+              />
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h2 class="h5 fw-bold text-dark mb-0">Suite Bosque</h2>
+                  <span class="fw-bold text-verde fs-6">$120<small class="text-muted fw-normal">/noche</small></span>
+                </div>
+
+                <p class="text-muted small mb-3">
+                  Habitación cómoda con vista al bosque y ambiente tranquilo para descansar.
+                </p>
+
+                <ul class="list-unstyled small text-secondary mb-3">
+                  <li class="mb-1">
+                    <i class="fa-solid fa-user-group me-2 text-success"></i>Hasta 3 huéspedes
+                  </li>
+                  <li class="mb-1">
+                    <i class="fa-solid fa-bed me-2 text-success"></i>Cama principal y vista natural
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-wifi me-2 text-success"></i>Wi-Fi y desayuno incluido
+                  </li>
+                </ul>
+
+                <!-- Detalles desplegables -->
+                <div class="collapse mb-3" id="detallesSuiteBosque">
+                  <div class="p-3 bg-light rounded-3 small text-secondary border">
+                    <strong>Detalles:</strong> Habitación ideal para descansar cerca del bosque,
+                    con acceso a senderos y áreas verdes del hotel.
+                  </div>
+                </div>
+
+                <div class="mt-auto d-flex flex-column gap-2">
+                  <div class="d-flex gap-2">
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalGaleria"
+                      data-galeria="suite-bosque"
+                    >
+                      <i class="fa-regular fa-images me-1"></i>Ver fotos
+                    </button>
+
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#detallesSuiteBosque"
+                      aria-expanded="false"
+                    >
+                      Más detalles
+                    </button>
+                  </div>
+
+                  <a
+                    href="reserva.html?habitacion=Suite%20Bosque"
+                    class="btn btn-naranja w-100 rounded-pill"
+                  >
+                    Reservar
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bungalow Perezoso -->
+          <div
+            class="col-lg-4 col-md-6 habitacion-item"
+            data-tipo="bungalow-perezoso"
+            data-precio="160"
+          >
+            <article class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden tarjeta-habitacion">
+              <img
+                src="Assets/img/card-servicios-1.jpg"
+                class="card-img-top imagen-tarjeta img-galeria-trigger"
+                alt="Bungalow Perezoso"
+                data-galeria="bungalow-perezoso"
+              />
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h2 class="h5 fw-bold text-dark mb-0">Bungalow Perezoso</h2>
+                  <span class="fw-bold text-verde fs-6">$160<small class="text-muted fw-normal">/noche</small></span>
+                </div>
+
+                <p class="text-muted small mb-3">
+                  Espacio más amplio y privado rodeado de naturaleza en La Fortuna.
+                </p>
+
+                <ul class="list-unstyled small text-secondary mb-3">
+                  <li class="mb-1">
+                    <i class="fa-solid fa-user-group me-2 text-success"></i>Hasta 4 huéspedes
+                  </li>
+                  <li class="mb-1">
+                    <i class="fa-solid fa-tree me-2 text-success"></i>Entorno silvestre y privado
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-wifi me-2 text-success"></i>Wi-Fi y desayuno incluido
+                  </li>
+                </ul>
+
+                <!-- Detalles desplegables sin recargar -->
+                <div class="collapse mb-3" id="detallesBungalowPerezoso">
+                  <div class="p-3 bg-light rounded-3 small text-secondary border">
+                    <strong>Detalles:</strong> Pensado para estadías relajantes en contacto
+                    directo con el entorno natural del hotel.
+                  </div>
+                </div>
+
+                <div class="mt-auto d-flex flex-column gap-2">
+                  <div class="d-flex gap-2">
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalGaleria"
+                      data-galeria="bungalow-perezoso"
+                    >
+                      <i class="fa-regular fa-images me-1"></i>Ver fotos
+                    </button>
+
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#detallesBungalowPerezoso"
+                      aria-expanded="false"
+                    >
+                      Más detalles
+                    </button>
+                  </div>
+
+                  <a
+                    href="reserva.html?habitacion=Bungalow%20Perezoso"
+                    class="btn btn-naranja w-100 rounded-pill"
+                  >
+                    Reservar
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Habitacion Jardin -->
+          <div
+            class="col-lg-4 col-md-6 habitacion-item"
+            data-tipo="habitacion-jardin"
+            data-precio="95"
+          >
+            <article class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden tarjeta-habitacion">
+              <img
+                src="assets/images/card-contacto.jpg"
+                class="card-img-top imagen-tarjeta img-galeria-trigger"
+                alt="Habitacion Jardin"
+                data-galeria="habitacion-jardin"
+              />
+              <div class="card-body d-flex flex-column p-4">
+                <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+                  <h2 class="h5 fw-bold text-dark mb-0">Habitacion Jardin</h2>
+                  <span class="fw-bold text-verde fs-6">$95<small class="text-muted fw-normal">/noche</small></span>
+                </div>
+
+                <p class="text-muted small mb-3">
+                  Opción práctica y acogedora junto a las áreas verdes y jardines.
+                </p>
+
+                <ul class="list-unstyled small text-secondary mb-3">
+                  <li class="mb-1">
+                    <i class="fa-solid fa-user-group me-2 text-success"></i>Hasta 2 huéspedes
+                  </li>
+                  <li class="mb-1">
+                    <i class="fa-solid fa-seedling me-2 text-success"></i>Vista hacia el jardín
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-wifi me-2 text-success"></i>Wi-Fi y desayuno incluido
+                  </li>
+                </ul>
+
+                <!-- Detalles desplegables sin recargar -->
+                <div class="collapse mb-3" id="detallesHabitacionJardin">
+                  <div class="p-3 bg-light rounded-3 small text-secondary border">
+                    <strong>Detalles:</strong> Ubicación cómoda cerca de los jardines
+                    y zonas comunes del hotel.
+                  </div>
+                </div>
+
+                <div class="mt-auto d-flex flex-column gap-2">
+                  <div class="d-flex gap-2">
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modalGaleria"
+                      data-galeria="habitacion-jardin"
+                    >
+                      <i class="fa-regular fa-images me-1"></i>Ver fotos
+                    </button>
+
+                    <button
+                      type="button"
+                      class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
+                      data-bs-toggle="collapse"
+                      data-bs-target="#detallesHabitacionJardin"
+                      aria-expanded="false"
+                    >
+                      Más detalles
+                    </button>
+                  </div>
+
+                  <a
+                    href="reserva.html?habitacion=Habitacion%20Jardin"
+                    class="btn btn-naranja w-100 rounded-pill"
+                  >
+                    Reservar
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Mensaje cuando no hay coincidencias -->
+        <div id="sinResultados" class="alert alert-light border text-center rounded-4 mt-4 d-none">
+          No hay habitaciones que coincidan con el filtro seleccionado.
+        </div>
+      </div>
+    </main>
+
+    <!-- Modal de Galería Interactiva -->
+    <div
+      class="modal fade"
+      id="modalGaleria"
+      tabindex="-1"
+      aria-labelledby="modalGaleriaTitulo"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content rounded-4 border-0 overflow-hidden">
+          <div class="modal-header border-0 pb-2">
+            <div>
+              <h5 class="modal-title fw-bold text-dark mb-0" id="modalGaleriaTitulo">
+                Galería de la Habitación
+              </h5>
+              <small class="text-muted" id="modalGaleriaSubtitulo"></small>
+            </div>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body p-0">
+            <div
+              id="carruselModalHabitacion"
+              class="carousel slide"
+              data-bs-ride="false"
+            >
+              <div class="carousel-inner" id="carruselModalSlides"></div>
+
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carruselModalHabitacion"
+                data-bs-slide="prev"
+              >
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carruselModalHabitacion"
+                data-bs-slide="next"
+              >
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="modal-footer border-0 pt-3">
+            <button
+              type="button"
+              class="btn btn-outline-secondary rounded-pill px-4"
+              data-bs-dismiss="modal"
+            >
+              Cerrar
+            </button>
+            <a
+              href="reserva.html"
+              id="modalBtnReservar"
+              class="btn btn-naranja rounded-pill px-4"
+            >
+              Reservar
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <footer class="footer-hotel text-light py-5">
+      <div class="container">
+        <div class="row g-4 justify-content-center align-items-start text-center">
+          <!-- Columna 1: Hotel -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-verde mb-3">
+              <i class="fa-solid fa-tree me-2"></i>Hotel Mundo De Perezosos
+            </h5>
+
+            <p class="small text-light opacity-75 mt-2 mb-0 mx-auto" style="max-width: 280px;">
+              Tu destino ideal para descansar, recargar energías y disfrutar del
+              entorno silvestre.
+            </p>
+          </div>
+
+          <!-- Columna 2: Navegación -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-white mb-3">Navegación</h5>
+
+            <ul class="list-unstyled small mb-0">
+              <li class="mb-2">
+                <a href="index.html" class="text-light opacity-75 text-decoration-none">
+                  Inicio
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <a
+                  href="habitaciones.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Habitaciones
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <a
+                  href="servicios.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Servicios
+                </a>
+              </li>
+
+              <li class="mb-0">
+                <a
+                  href="contacto.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Contacto
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Columna 3: Contáctanos -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-white mb-3">Información de Contacto</h5>
+
+            <div class="small text-center">
+              <p class="text-light opacity-75 mb-2">
+                <i class="fa-solid fa-envelope me-2 text-warning"></i>
+                info@mundodeperezosos.com
+              </p>
+
+              <p class="text-light opacity-75 mb-2">
+                <i class="fa-solid fa-phone me-2 text-warning"></i>
+                +506 2050-2041
+              </p>
+
+              <p class="text-light opacity-75 mb-0">
+                <i class="fa-solid fa-location-dot me-2 text-warning"></i>
+                La Fortuna, Costa Rica
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-light border-opacity-25 my-4" />
+
+        <div class="text-center small text-light opacity-75">
+          &copy; 2026 Hotel Mundo De Perezosos. Todos los derechos reservados.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS específico de habitaciones -->
+    <script src="assets/js/habitaciones.js"></script>
+  </body>
+</html>

@@ -1,78 +1,166 @@
-<style>
-  @import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=IM+Fell+Great+Primer&family=Lobster&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
-</style>
 <!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contacto</title>
-    <link rel="stylesheet" href="../css/contacto.css" /> 
+
+    <!-- Icono de la pestaña -->
+    <link rel="icon" type="image/png" href="Assets/img/logo.png" />
+
+    <!-- Fuentes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=IM+Fell+Great+Primer&family=Lobster&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Iconos -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Link de CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="Assets/css/contacto.css" />
   </head>
-hola mundo
-  <body>
-    <section class="contact-section">
-      <div class="contact-container">
+
+  <body class="bg-white">
+    <!-- Encabezado -->
+    <nav class="navbar navbar-light bg-white sticky-top shadow-sm">
+      <div class="container-fluid px-3">
+        <!-- Logo del Nav -->
+        <a class="navbar-brand py-1" href="index.html">
+          <img
+            src="Assets/img/logo2.png"
+            alt="Hotel Mundo De Perezosos"
+            class="logo-hotel"
+          />
+        </a>
+
+        <!-- Boton del menu tipo hamburguesa -->
+        <button
+          class="navbar-toggler border border-2 border-dark rounded-2"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-center">
+            <li class="nav-item">
+              <a class="nav-link fw-semibold text-verde" href="index.html">
+                Inicio
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="habitaciones.html">
+                Habitaciones
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="servicios.html">
+                Servicios
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active text-dark" href="contacto.html">
+                Contacto
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link text-dark" href="reserva.html"> Reserva </a>
+            </li>
+
+            <!-- Acceso para el administrador -->
+            <li class="nav-item ms-lg-3">
+              <a class="nav-link text-muted small" href="login.html">
+                <i class="fa-solid fa-lock me-1"></i>Acceso Admin
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="contactoSeccion">
+      <div class="contactoContenedor">
         <!-- Header -->
-        <div class="contact-header">
-          <p class="eyebrow">Contacto</p>
+        <div class="contacto-header">
+          <p class="tituloContacto">Contacto</p>
           <h2>Hablemos</h2>
-          <p class="subtitle">
+          <p class="subtitulos">
             ¿Tienes una pregunta? Nos encantaría escucharte.
           </p>
         </div>
 
-        <!-- Main Content -->
-        <div class="contact-content">
+        <!-- Main Contenido -->
+        <div class="contactoContenido">
           <!-- Formulario -->
-          <div class="form-container">
-            <form class="contact-form">
-              <div class="form-group">
+          <div class="formContenedor">
+            <form class="formContacto">
+              <div class="formGrupo">
                 <label for="nombre">Nombre</label>
                 <input type="text" id="nombre" name="nombre" required />
               </div>
 
-              <div class="form-group">
+              <div class="formGrupo">
                 <label for="email">Gmail</label>
                 <input type="email" id="email" name="email" required />
               </div>
 
-              <div class="form-group">
+              <div class="formGrupo">
                 <label for="asunto">Asunto</label>
                 <input type="text" id="asunto" name="asunto" required />
               </div>
 
-              <div class="form-group">
+              <div class="formGrupo">
                 <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="mensaje" rows="5" required>
-                </textarea>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  required
+                ></textarea>
               </div>
 
-              <button type="submit" class="btn-submit">Enviar</button>
+              <button type="submit" class="btnSubmit">Enviar</button>
             </form>
           </div>
 
           <!-- Info y Mapa -->
-          <div class="info-container">
-            <div class="contact-info">
+          <div class="ContenedorInfo">
+            <div class="contactoInfo">
               <h3>Información de contacto</h3>
-              <div class="info-items">
-                <a href="gmail: hotelejemplar@gmail.com" class="info-link">
-                  <span class="icon">✉️</span>
-                  <span>hotelejemplar@gmail.com </span>
+              <div class="infoPartes">
+                <a href="mailto:info@mundodeperezosos.com" class="infoLinks">
+                  <span class="iconos">✉️</span>
+                  <span> info@mundodeperezosos.com</span>
                 </a>
-                <a href="tel: 7290-4868" class="info-link">
-                  <span class="icon">📱</span>
-                  <span>(+506) 7290-4868</span>
+                <a href="tel:2050-2041" class="infoLinks">
+                  <span class="iconos">📱</span>
+                  <span>(+506) 2050-2041</span>
                 </a>
-                <div class="info-link">
-                  <span class="icon">🗺️</span>
+                <div class="infoLinks">
+                  <span class="iconos">🗺️</span>
                   <span>Alajuela, San Carlos, Costa Rica</span>
                 </div>
               </div>
 
               <!-- Redes Sociales -->
-              <div class="social-links">
+              <div class="redesSociales">
                 <a
                   href="https://instagram.com/tuusuario"
                   target="_blank"
@@ -89,7 +177,7 @@ hola mundo
             </div>
 
             <!-- Google Maps -->
-            <div class="map-container">
+            <div class="mapaContenedor">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d993759.1119501984!2d-84.53163665256766!3d10.482346901871837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa077e881828f4f%3A0xea6f02d26460f2fc!2sProvincia%20de%20Alajuela%2C%20San%20Carlos!5e1!3m2!1ses!2scr!4v1790712192045!5m2!1ses!2scr"
                 width="600"
@@ -105,5 +193,103 @@ hola mundo
         </div>
       </div>
     </section>
+
+    <!-- Pie de página -->
+    <footer class="footer-hotel text-light py-5">
+      <div class="container">
+        <div
+          class="row g-4 justify-content-center align-items-start text-center"
+        >
+          <!--  Hotel -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-verde mb-3">
+              <i class="fa-solid fa-tree me-2"></i>Hotel Mundo De Perezosos
+            </h5>
+
+            <p
+              class="small text-light opacity-75 mt-2 mb-0 mx-auto"
+              style="max-width: 280px"
+            >
+              Tu destino ideal para descansar, recargar energías y disfrutar del
+              entorno silvestre.
+            </p>
+          </div>
+
+          <!-- Columna 2: Navegación -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-white mb-3">Navegación</h5>
+
+            <ul class="list-unstyled small mb-0">
+              <li class="mb-2">
+                <a
+                  href="index.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Inicio
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <a
+                  href="habitaciones.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Habitaciones
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <a
+                  href="servicios.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Servicios
+                </a>
+              </li>
+
+              <li class="mb-0">
+                <a
+                  href="contacto.html"
+                  class="text-light opacity-75 text-decoration-none"
+                >
+                  Contacto
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Columna 3: Contáctanos -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-white mb-3">Contáctanos</h5>
+
+            <div class="small text-center">
+              <p class="text-light opacity-75 mb-2">
+                <i class="fa-solid fa-envelope me-2 text-warning"></i>
+                info@mundodeperezosos.com
+              </p>
+
+              <p class="text-light opacity-75 mb-2">
+                <i class="fa-solid fa-phone me-2 text-warning"></i>
+                +506 2050-2041
+              </p>
+
+              <p class="text-light opacity-75 mb-0">
+                <i class="fa-solid fa-location-dot me-2 text-warning"></i>
+                La Fortuna, Costa Rica
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="border-light border-opacity-25 my-4" />
+
+        <div class="text-center small text-light opacity-75">
+          &copy; 2026 Hotel Mundo De Perezosos. Todos los derechos reservados.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
