@@ -24,10 +24,12 @@
     <link rel="stylesheet" href="assets/css/style.css" />
   </head>
 
-  <!-- Encabezado -->
+
   <body class="bg-white">
+    <!-- Encabezado -->
     <nav class="navbar navbar-light bg-white sticky-top shadow-sm">
-      <div class="container-fluid px-3"> <!--fluid es para que el contenedor se extienda al 100% del ancho del viewport -->
+      <div class="container-fluid px-3">
+        <!--fluid es para que el contenedor se extienda al 100% del ancho del viewport -->
 
         <!-- Logo del Nav -->
         <a class="navbar-brand py-1" href="index.html">
@@ -74,7 +76,7 @@
             <li class="nav-item">
               <a class="nav-link text-dark" href="contacto.html"> Contacto </a>
             </li>
-             <li class="nav-item">
+            <li class="nav-item">
               <a class="nav-link text-dark" href="reserva.html"> Reserva </a>
             </li>
 
@@ -89,13 +91,14 @@
       </div>
     </nav>
 
-    <!-- Carrusel principal -->
+    <!-- Primer carrusel -->
     <header
       id="heroCarousel"
       class="carousel slide carousel-fade"
       data-bs-ride="carousel"
     >
       <div class="carousel-inner">
+  
         <!-- Primer imagen perezoso-->
         <div class="carousel-item active">
           <img
@@ -104,37 +107,44 @@
             alt="Hotel Mundo De Perezosos"
           />
 
-          <div class="carousel-caption d-none d-md-block">
+          <div
+            class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+          >
             <h1 class="display-4 fw-bold">Bienvenido al Descanso Natural</h1>
 
-            <p class="lead">Un oasis de tranquilidad rodeado de naturaleza.</p>
+            <p class="lead">Un oasis de tranquilidad rodeado de naturaleza y mucha vida silvestre.
+            </p>
 
             <a
               href="reserva.html"
-              class="btn btn-naranja rounded-pill boton-reserva"
+              class="btn btn-naranja btn-lg rounded-pill boton-reserva"
             >
-              Reserva Ahora
+              Reserva 
             </a>
           </div>
         </div>
 
-        <!-- Segunda imagen -->
-        <div class="carousel-item imagen-segunda">
+        <!-- Segunda imag Habitaciones -->
+        <div class="carousel-item">
+          <img
+            src="Assets/img/carrusel2.jpeg"
+            class="d-block w-100 imagen-principal"
+            alt="Habitaciones del hotel"
+          />
+
           <div
-            class="carousel-caption d-flex flex-column justify-content-center h-100 bg-negro bg-opacity-60 rounded p-4"
+            class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
           >
-            <h1 class="display-3 fw-bold text-black">
-              Habitaciones de Ensueño
-            </h1>
+            <div class="fondo-texto">
+              <h1 class="display-4 fw-bold">Habitaciones de Ensueño</h1>
 
-            <p class="lead text-black">
-              Diseñadas para brindarte confort supremo en medio del bosque.
-            </p>
+              <p class="lead">
+                Diseñadas para brindarte confort supremo en medio del bosque.
+              </p>
 
-            <div>
               <a
                 href="habitaciones.html"
-                class="btn btn-naranja btn-lg rounded-pill px-5 shadow"
+                class="btn btn-naranja btn-lg rounded-pill boton-reserva"
               >
                 Ver Habitaciones
               </a>
@@ -143,6 +153,7 @@
         </div>
       </div>
 
+<!-- Indicadores del carrusel -->
       <button
         class="carousel-control-prev"
         type="button"
@@ -162,48 +173,50 @@
       </button>
     </header>
 
-    <!-- Presentación del hotel -->
-    <section class="container my-5 py-5">
-      <div class="row align-items-center">
-        <div class="col-lg-6 mb-4 mb-lg-0">
-          <span
-            class="badge text-white mb-2 px-3 py-2 fw-bold text-uppercase etiqueta-naranja"
-          >
-            Nuestra Esencia
-          </span>
+    <!-- Presentacion del hotel -->
+    <section class="bg-light py-5 p-hotel">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <span
+              class="badge text-white mb-2 px-3 py-2 fw-bold text-uppercase etiqueta-naranja"
+            >
+              Nuestra Esencia
+            </span>
 
-          <h2 class="display-5 fw-bold text-verde mb-3">
-            Un Refugio de Paz y Naturaleza
-          </h2>
+            <h2 class="display-5 fw-bold text-center text-lg-start mb-3">
+              Un Refugio de Paz y Naturaleza
+            </h2>
 
-          <p class="lead text-secondary">
-            En Hotel Mundo De Perezosos nos dedicamos a ofrecer una experiencia
-            en perfecta armonía con el entorno natural.
-          </p>
+            <p class="lead text-secondary text-lg-start mb-4">
+              En Hotel Mundo De Perezosos te ofrecemos una experiencia
+              en perfecta armonía con el entorno natural.
+            </p>
 
-          <p class="text-muted">
-            Fundado como un proyecto de conservación y hospitalidad, brindamos
-            el espacio ideal para desconectarse de la rutina diaria. Sumérgete
-            en el ritmo pausado de la naturaleza con todas las comodidades
-            modernas.
-          </p>
-        </div>
+            <p class="text-muted text-lg-start mb-0">
+              Fundado como un proyecto de conservación y hospitalidad, brindamos
+              el espacio ideal para desconectarse de la rutina diaria. Sumérgete
+              en el ritmo pausado de la naturaleza con todas las comodidades
+              modernas.
+            </p>
+          </div>
 
-        <div class="col-lg-6">
-          <img
-            src="assets/images/historia.jpg"
-            alt="Historia del Hotel"
-            class="img-fluid rounded-4 shadow-lg border border-3 border-success"
-          />
+          <div class="col-lg-6">
+            <img
+              src="assets/img/historia.jpeg"
+              alt="Historia del Hotel"
+              class="img-fluid rounded-4 shadow-lg border border-3 border-success"
+            />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Enlaces a las otras secciones -->
+    <!-- Ultimas tres secciones -->
     <section class="bg-light py-5">
       <div class="container">
         <div class="text-center mb-5">
-          <h2 class="display-6 fw-bold text-verde">Explora Nuestro Sitio</h2>
+          <h2 class="display-6 fw-bold text-green">Explora Nuestro Sitio</h2>
 
           <p class="text-muted">
             Descubre todo lo que tenemos preparado para tu próxima estadía
@@ -234,7 +247,7 @@
 
                 <a
                   href="habitaciones.html"
-                  class="btn btn-verde-outline mt-auto w-100 rounded-pill"
+                  class="btn btn-naranja mt-auto w-100 rounded-pill"
                 >
                   Ver Opciones
                 </a>
@@ -275,7 +288,7 @@
                   ></button>
                 </div>
 
-                <!-- Fotos que van cambiando -->
+                <!-- Fotos -->
                 <div class="carousel-inner">
                   <div class="carousel-item active" data-bs-interval="3000">
                     <img
@@ -349,7 +362,7 @@
 
                 <a
                   href="servicios.html"
-                  class="btn btn-verde-outline mt-auto w-100 rounded-pill"
+                  class="btn btn-naranja mt-auto w-100 rounded-pill"
                 >
                   Explorar Tours
                 </a>
@@ -370,7 +383,7 @@
 
               <div class="card-body d-flex flex-column p-4">
                 <h5 class="card-title fw-bold text-dark">
-                  Ubicación y Reservas
+                  Ubicación y Consultas
                 </h5>
 
                 <p class="card-text text-muted">
@@ -382,7 +395,7 @@
                   href="contacto.html"
                   class="btn btn-naranja mt-auto w-100 rounded-pill"
                 >
-                  Reservar Ahora
+                 Contáctanos
                 </a>
               </div>
             </div>
@@ -391,27 +404,29 @@
       </div>
     </section>
 
-    <!-- Pie de página -->
-    <footer class="bg-negro text-black pt-5 pb-4">
+<!-- Pie de página -->
+    <footer class="footer-hotel text-light py-5">
       <div class="container">
-        <div class="row g-4">
-          <div class="col-md-4 text-center">
+        <div class="row g-4 justify-content-center align-items-start text-center">
+          <!-- Columna 1: Hotel -->
+          <div class="col-md-4">
             <h5 class="fw-bold text-verde mb-3">
               <i class="fa-solid fa-tree me-2"></i>Hotel Mundo De Perezosos
             </h5>
 
-            <p class="small text-secondary">
+            <p class="small text-light opacity-75 mt-2 mb-0 mx-auto" style="max-width: 280px;">
               Tu destino ideal para descansar, recargar energías y disfrutar del
               entorno silvestre.
             </p>
           </div>
 
-          <div class="col-md-4 text-center">
-            <h5 class="fw-bold text-black mb-3">Navegación</h5>
+          <!-- Columna 2: Navegación -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-white mb-3">Navegación</h5>
 
-            <ul class="list-unstyled small">
+            <ul class="list-unstyled small mb-0">
               <li class="mb-2">
-                <a href="index.html" class="text-black-50 text-decoration-none">
+                <a href="index.html" class="text-light opacity-75 text-decoration-none">
                   Inicio
                 </a>
               </li>
@@ -419,7 +434,7 @@
               <li class="mb-2">
                 <a
                   href="habitaciones.html"
-                  class="text-black-50 text-decoration-none"
+                  class="text-light opacity-75 text-decoration-none"
                 >
                   Habitaciones
                 </a>
@@ -428,16 +443,16 @@
               <li class="mb-2">
                 <a
                   href="servicios.html"
-                  class="text-black-50 text-decoration-none"
+                  class="text-light opacity-75 text-decoration-none"
                 >
                   Servicios
                 </a>
               </li>
 
-              <li class="mb-2">
+              <li class="mb-0">
                 <a
                   href="contacto.html"
-                  class="text-black-50 text-decoration-none"
+                  class="text-light opacity-75 text-decoration-none"
                 >
                   Contacto
                 </a>
@@ -445,29 +460,32 @@
             </ul>
           </div>
 
-          <div class="col-md-4 text-center">
-            <h5 class="fw-bold text-black mb-3">Contáctanos</h5>
+          <!-- Columna 3: Contáctanos -->
+          <div class="col-md-4">
+            <h5 class="fw-bold text-white mb-3">Información de Contacto</h5>
 
-            <p class="small text-black-50 mb-2">
-              <i class="fa-solid fa-envelope me-2 text-warning"></i>
-              info@mundodeperezosos.com
-            </p>
+            <div class="small text-center">
+              <p class="text-light opacity-75 mb-2">
+                <i class="fa-solid fa-envelope me-2 text-warning"></i>
+                info@mundodeperezosos.com
+              </p>
 
-            <p class="small text-black-50 mb-2">
-              <i class="fa-solid fa-phone me-2 text-warning"></i>
-              +506 2050-2041
-            </p>
+              <p class="text-light opacity-75 mb-2">
+                <i class="fa-solid fa-phone me-2 text-warning"></i>
+                +506 2050-2041
+              </p>
 
-            <p class="small text-black-50">
-              <i class="fa-solid fa-location-dot me-2 text-warning"></i>
-              La Fortuna, Costa Rica
-            </p>
+              <p class="text-light opacity-75 mb-0">
+                <i class="fa-solid fa-location-dot me-2 text-warning"></i>
+                La Fortuna, Costa Rica
+              </p>
+            </div>
           </div>
         </div>
 
-        <hr class="border-secondary my-4" />
+        <hr class="border-light border-opacity-25 my-4" />
 
-        <div class="text-center small text-black-50">
+        <div class="text-center small text-light opacity-75">
           &copy; 2026 Hotel Mundo De Perezosos. Todos los derechos reservados.
         </div>
       </div>

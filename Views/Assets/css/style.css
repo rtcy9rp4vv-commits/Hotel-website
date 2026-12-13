@@ -4,36 +4,48 @@
   object-fit: contain;
 }
 
-/* Tamaño del boton del menu principal */
+/* Tamaño del boton del menu */
 .navbar-toggler { 
     padding: 12px 14px;
 }
 
-/* Img del carrusel principal */
+/* Img del carrusel principal y botones*/
 .imagen-principal {
   height: 70vh;
   object-fit: cover;
+  filter: brightness(0.7);
 }
+ /* Ajusta el efecto del texto */
+.carousel-caption h1,
+.carousel-caption p {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
+}
+
 .boton-reserva {
-  background-color: #e65100;
+  background-color: #e65c00;
+  border-color: #e65c00;
   color: white;
   font-weight: bold;
-  padding: 10px 20px;
+  padding: 8px 18px;
   border-radius: 50px;
   transition: background-color 0.3s ease;
 }
-
-.imagen-segunda {
-  height: 75vh;
-  min-height: 450px;
-  background: url("assets/img/img2.jpg") center / cover no-repeat;
+.boton-reserva:hover {
+  background-color: #ef3901;
+  color: white;
 }
-
-/* Etiqueta que aparece en la presentación */
+/* Segunda sección etiqueta */
 .etiqueta-naranja {
-  background-color: #e65100;
+  background-color: #e65c00;
 }
 
+@media (min-width: 992px) {
+  .presentacion-hotel .container {
+    max-width: 1120px;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
 /* Imágenes de las tarjetas */
 .imagen-tarjeta {
   height: 220px;
@@ -44,4 +56,32 @@
 .icono-carrusel {
   width: 1.2rem;
   height: 1.2rem;
+}
+
+.btn-naranja {
+  background-color: #e65c00;
+  border-color: #e65c00;
+  color: #ffffff;
+}
+
+.btn-naranja:hover,
+.btn-naranja:focus {
+  background-color: #cc5200;
+  border-color: #cc5200;
+  color: #ffffff;
+}
+
+/* Pie de pag */
+.footer-hotel {
+  background-color: #2f483b;
+}
+
+.footer-hotel h5 {
+  line-height: 1.3;
+  min-height: 1.6rem;
+}
+
+.footer-hotel a:hover {
+  opacity: 1 !important;
+  text-decoration: underline !important;
 }

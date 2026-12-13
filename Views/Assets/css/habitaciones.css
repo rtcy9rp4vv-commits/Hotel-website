@@ -1,0 +1,57 @@
+
+
+.logo-hotel {
+  height: 70px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Tamaño del boton del menu */
+.navbar-toggler { 
+    padding: 12px 14px;
+
+}
+.subtitulo-habitaciones {
+  max-width: 640px;
+}
+
+.footer-descripcion {
+  max-width: 280px;
+}
+
+.tarjeta-habitacion {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-habitacion:hover {
+  transform: translateY(-4px);
+}
+
+.img-galeria-trigger {
+  cursor: pointer;
+}
+
+.imagen-modal-galeria {
+  height: 400px;
+  object-fit: cover;
+}
+
+@media (max-width: 576px) {
+  .imagen-modal-galeria {
+    height: 260px;
+  }
+}
+/* Pie de pag */
+.footer-hotel {
+  background-color: #2f483b;
+}
+
+.footer-hotel h5 {
+  line-height: 1.3;
+  min-height: 1.6rem;
+}
+
+.footer-hotel a:hover {
+  opacity: 1 !important;
+  text-decoration: underline !important;
+}
