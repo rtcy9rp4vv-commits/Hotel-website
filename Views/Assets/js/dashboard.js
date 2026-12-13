@@ -44,8 +44,8 @@ const ingresos  = new Chart(graficoIngresos, {
     data: {
         labels: ["Temporada baja", "Temporada media", "Temporada alta"],
         datasets: [{
-            label: "Ingresos del hotel (₡)",
-            data: [1500000, 2500000, 4000000],
+            label: "Ingresos del hotel ($)",
+            data: [3000, 5000, 8000],
             backgroundColor: ["#ffc107", "#17a2b8", "#28a745"]
         }]
         },
@@ -83,9 +83,9 @@ const reservas = new Chart(graficoReservas, {
     type: "pie",
     data: {
         labels: [
-            "Habitación Perezoso",
-            "Cabaña del Bosque",
-            "Suite Pura Vida"
+            "Suite Bosque",
+            "Bungalow Perezoso",
+            "Habitacion Jardin"
         ],
         datasets: [{
             label: "Cantidad de reservas",
