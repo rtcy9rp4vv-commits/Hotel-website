@@ -1,6 +1,6 @@
 
 
-document.addEventListener("DOMContentLoaded", function () {
+document.addEventListener("DOMContentLoaded", () => {
   const filtroTipo = document.getElementById("filtroTipo");
   const filtroPrecio = document.getElementById("filtroPrecio");
   const btnLimpiar = document.getElementById("btnLimpiarFiltros");
@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const sinResultados = document.getElementById("sinResultados");
 
   const galerias = {
-    "suite-bosque": {
+    "suite-bosque": {g
       titulo: "Suite Bosque",
       subtitulo: "$120 por noche",
       fotos: [
