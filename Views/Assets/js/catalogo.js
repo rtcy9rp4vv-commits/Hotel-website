@@ -1,134 +1,55 @@
-
-
-document.addEventListener("DOMContentLoaded", () => {
-  const filtroTipo = document.getElementById("filtroTipo");
-  const filtroPrecio = document.getElementById("filtroPrecio");
-  const btnLimpiar = document.getElementById("btnLimpiarFiltros");
-  const items = document.querySelectorAll(".habitacion-item");
-  const sinResultados = document.getElementById("sinResultados");
-
-  const galerias = {
-    "suite-bosque": {g
-      titulo: "Suite Bosque",
-      subtitulo: "$120 por noche",
-      fotos: [
-        {
-          src: "assets/images/card-habitaciones.jpg",
-          alt: "Suite Bosque"
-        },
-        {
-          src: "assets/img/historia.jpeg",
-          alt: "Entorno natural cercano a Suite Bosque"
-        }
-      ]
-    },
-    "bungalow-perezoso": {
-      titulo: "Bungalow Perezoso",
-      subtitulo: "$160 por noche",
-      fotos: [
-        {
-          src: "Assets/img/card-servicios-1.jpg",
-          alt: "Bungalow Perezoso"
-        },
-        {
-          src: "assets/img/historia.jpeg",
-          alt: "Entorno natural cercano a Bungalow Perezoso"
-        }
-      ]
-    },
-    "habitacion-jardin": {
-      titulo: "Habitacion Jardin",
-      subtitulo: "$95 por noche",
-      fotos: [
-        {
-          src: "assets/images/card-contacto.jpg",
-          alt: "Habitacion Jardin"
-        },
-        {
-          src: "assets/img/historia.jpeg",
-          alt: "Entorno natural cercano a Habitacion Jardin"
-        }
-      ]
-    }
-  };
-
-  function aplicarFiltros() {
-    const tipoSeleccionado = filtroTipo.value;
-    const precioMaximo = filtroPrecio.value;
-    let visibles = 0;
-
-    items.forEach((item) => {
-      const tipoItem = item.dataset.tipo;
-      const precioItem = Number(item.dataset.precio);
-
-      const coincideTipo =
-        tipoSeleccionado === "todos" || tipoItem === tipoSeleccionado;
-      const coincidePrecio =
-        precioMaximo === "todos" || precioItem <= Number(precioMaximo);
-
-      if (coincideTipo && coincidePrecio) {
-        item.classList.remove("d-none");
-        visibles++;
-      } else {
-        item.classList.add("d-none");
-      }
-    });
-
-    sinResultados.classList.toggle("d-none", visibles > 0);
+const galerias = {
+  "suite-bosque": {
+    titulo: "Suite Bosque",
+    subtitulo: "$120 / noche · Vista al bosque",
+    reservaUrl: "reserva.html?habitacion=Suite%20Bosque",
+    fotos: [
+      "assets/img/imgBosqueH.jpeg",
+      "assets/img/suite-bosque-2.jpg"
+    ]
+  },
+  "bungalow-perezoso": {
+    titulo: "Bungalow Perezoso",
+    subtitulo: "$160 / noche · Entorno silvestre y privado",
+    reservaUrl: "reserva.html?habitacion=Bungalow%20Perezoso",
+    fotos: [
+      "assets/img/imgPerezosoH.jpeg",
+      "assets/img/bungalow-2.jpg"
+    ]
+  },
+  "habitacion-jardin": {
+    titulo: "Habitacion Jardin",
+    subtitulo: "$95 / noche · Vista hacia el jardín",
+    reservaUrl: "reserva.html?habitacion=Habitacion%20Jardin",
+    fotos: [
+      "assets/img/imgJardinH.jpeg",
+      "assets/img/jardin-2.jpg"
+    ]
   }
+};
 
-  filtroTipo.addEventListener("change", aplicarFiltros);
-  filtroPrecio.addEventListener("change", aplicarFiltros);
+const modalFotos = document.getElementById("modalFotos");
+const tituloFotos = document.getElementById("tituloFotos");
+const subtituloFotos = document.getElementById("subtituloFotos");
+const slidesFotos = document.getElementById("slidesFotos");
+const btnReservarFotos = document.getElementById("btnReservarFotos");
 
-  btnLimpiar.addEventListener("click", function () {
-    filtroTipo.value = "todos";
-    filtroPrecio.value = "todos";
-    aplicarFiltros();
-  });
+modalFotos.addEventListener("show.bs.modal", (event) => {
+  const trigger = event.relatedTarget;
+  const clave = trigger.getAttribute("data-galeria");
+  const data = galerias[clave];
 
-  const modalGaleria = document.getElementById("modalGaleria");
-  const modalTitulo = document.getElementById("modalGaleriaTitulo");
-  const modalSubtitulo = document.getElementById("modalGaleriaSubtitulo");
-  const carruselSlides = document.getElementById("carruselModalSlides");
-  const modalBtnReservar = document.getElementById("modalBtnReservar");
+  if (!data) return;
 
-  function cargarGaleria(clave) {
-    const datos = galerias[clave];
-    if (!datos) return;
+  tituloFotos.textContent = data.titulo;
+  subtituloFotos.textContent = data.subtitulo;
+  btnReservarFotos.href = data.reservaUrl;
 
-    modalTitulo.textContent = datos.titulo;
-    modalSubtitulo.textContent = datos.subtitulo;
-    modalBtnReservar.textContent = "Reservar";
-    modalBtnReservar.href =
-      "reserva.html?habitacion=" + encodeURIComponent(datos.titulo);
-
-    carruselSlides.innerHTML = datos.fotos
-      .map(
-        (foto, index) => `
-        <div class="carousel-item ${index === 0 ? "active" : ""}">
-          <img
-            src="${foto.src}"
-            class="d-block w-100 imagen-modal-galeria"
-            alt="${foto.alt}"
-          />
-        </div>
-      `
-      )
-      .join("");
-  }
-
-  modalGaleria.addEventListener("show.bs.modal", function (event) {
-    const disparador = event.relatedTarget;
-    const clave = disparador ? disparador.getAttribute("data-galeria") : null;
-    if (clave) cargarGaleria(clave);
-  });
-
-  document.querySelectorAll("img[data-galeria]").forEach((img) => {
-    img.addEventListener("click", function () {
-      const clave = this.getAttribute("data-galeria");
-      cargarGaleria(clave);
-      const instanciaModal = bootstrap.Modal.getOrCreateInstance(modalGaleria);
-      instanciaModal.show();
-    });
-  });
+  slidesFotos.innerHTML = data.fotos
+    .map((ruta, i) => `
+      <div class="carousel-item ${i === 0 ? "active" : ""}">
+        <img src="${ruta}" class="d-block w-100" alt="${data.titulo}" style="max-height: 420px; object-fit: cover;">
+      </div>
+    `)
+    .join("");
 });
