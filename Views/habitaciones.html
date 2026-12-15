@@ -6,7 +6,7 @@
     <title>Habitaciones | Hotel Mundo De Perezosos</title>
 
     <!-- Icono de la pestaña -->
-    <link rel="icon" type="image/png" href="Assets/img/logo.png" />
+    <link rel="icon" type="image/png" href="assets/img/logo.png" />
 
     <!-- Bootstrap css -->
     <link
@@ -22,7 +22,6 @@
 
     <!-- Mi CSS-->
     <link rel="stylesheet" href="assets/css/style.css" />
-    <link rel="stylesheet" href="assets/css/servicios.css" />
     <link rel="stylesheet" href="assets/css/habitaciones.css" />
   </head>
 
@@ -33,7 +32,7 @@
         <!-- Logo del Nav -->
         <a class="navbar-brand py-1" href="index.html">
           <img
-            src="Assets/img/logo2.png"
+            src="assets/img/logo2.png"
             alt="Hotel Mundo De Perezosos"
             class="logo-hotel"
           />
@@ -52,7 +51,7 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto align-items-center">
             <li class="nav-item">
-              <a class="nav-link text-dark" href="index.html"> Inicio </a>
+              <a class="nav-link text-dark" href="index.html">Inicio</a>
             </li>
 
             <li class="nav-item">
@@ -65,17 +64,15 @@
             </li>
 
             <li class="nav-item">
-              <a class="nav-link text-dark" href="servicios.html">
-                Servicios
-              </a>
+              <a class="nav-link text-dark" href="servicios.html">Servicios</a>
             </li>
 
             <li class="nav-item">
-              <a class="nav-link text-dark" href="contacto.html"> Contacto </a>
+              <a class="nav-link text-dark" href="contacto.html">Contacto</a>
             </li>
 
             <li class="nav-item">
-              <a class="nav-link text-dark" href="reserva.html"> Reserva </a>
+              <a class="nav-link text-dark" href="reserva.html">Reserva</a>
             </li>
 
             <!-- Acceso para el administrador -->
@@ -90,25 +87,19 @@
     </nav>
 
     <!-- Inicio -->
-    <header class="hero-habitaciones">
-      <div class="hero-contenido">
-        <h1>Tu Refugio en el Bosque</h1>
-        <p>
-          Despierta con el sonido de la naturaleza en La Fortuna. Todas nuestras
-          tarifas incluyen desayuno típico y acceso a senderos privados.
-        </p>
-      </div>
-    </header>
+    <section class="container pt-5 pb-2 text-center">
+      <h1 class="mb-3">Tu Refugio en el Bosque</h1>
+      <p class="mb-0">
+        Despierta con el sonido de la naturaleza en La Fortuna. Todas nuestras
+        tarifas incluyen desayuno típico y acceso a senderos privados.
+      </p>
+    </section>
 
     <main class="container my-5">
       <!-- Grid de habitaciones -->
       <div class="row g-4" id="catalogoHabitaciones">
         <!-- Suite Bosque -->
-        <div
-          class="col-lg-4 col-md-6 habitacion-item"
-          data-tipo="suite-bosque"
-          data-precio="120"
-        >
+        <div class="col-lg-4 col-md-6 habitacion-item">
           <article
             class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden tarjeta-habitacion"
           >
@@ -116,6 +107,8 @@
               src="assets/img/img-Habitacion1.jpeg"
               class="card-img-top imagen-tarjeta img-galeria-trigger"
               alt="Suite Bosque"
+              data-bs-toggle="modal"
+              data-bs-target="#modalFotos"
               data-galeria="suite-bosque"
             />
             <div class="card-body d-flex flex-column p-4">
@@ -163,7 +156,7 @@
                     type="button"
                     class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
                     data-bs-toggle="modal"
-                    data-bs-target="#modalGaleria"
+                    data-bs-target="#modalFotos"
                     data-galeria="suite-bosque"
                   >
                     <i class="fa-regular fa-images me-1"></i>Ver fotos
@@ -174,7 +167,6 @@
                     class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
                     data-bs-toggle="collapse"
                     data-bs-target="#detallesSuiteBosque"
-                    aria-expanded="false"
                   >
                     Más detalles
                   </button>
@@ -192,18 +184,16 @@
         </div>
 
         <!-- Bungalow Perezoso -->
-        <div
-          class="col-lg-4 col-md-6 habitacion-item"
-          data-tipo="bungalow-perezoso"
-          data-precio="160"
-        >
+        <div class="col-lg-4 col-md-6 habitacion-item">
           <article
             class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden tarjeta-habitacion"
           >
             <img
-              src="Assets/img/imgBumgaloH.jpeg"
+              src="assets/img/imgBumgaloH.jpeg"
               class="card-img-top imagen-tarjeta img-galeria-trigger"
               alt="Bungalow Perezoso"
+              data-bs-toggle="modal"
+              data-bs-target="#modalFotos"
               data-galeria="bungalow-perezoso"
             />
             <div class="card-body d-flex flex-column p-4">
@@ -212,7 +202,7 @@
               >
                 <h2 class="h5 fw-bold text-dark mb-0">Bungalow Perezoso</h2>
                 <span class="fw-bold text-verde fs-6"
-                  >$160<small class="text-muted fw-normal">/noche</small></span
+                  >$75<small class="text-muted fw-normal">/noche</small></span
                 >
               </div>
 
@@ -250,7 +240,7 @@
                     type="button"
                     class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
                     data-bs-toggle="modal"
-                    data-bs-target="#modalGaleria"
+                    data-bs-target="#modalFotos"
                     data-galeria="bungalow-perezoso"
                   >
                     <i class="fa-regular fa-images me-1"></i>Ver fotos
@@ -261,7 +251,6 @@
                     class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
                     data-bs-toggle="collapse"
                     data-bs-target="#detallesBungalowPerezoso"
-                    aria-expanded="false"
                   >
                     Más detalles
                   </button>
@@ -279,11 +268,7 @@
         </div>
 
         <!-- Habitacion Jardin -->
-        <div
-          class="col-lg-4 col-md-6 habitacion-item"
-          data-tipo="habitacion-jardin"
-          data-precio="95"
-        >
+        <div class="col-lg-4 col-md-6 habitacion-item">
           <article
             class="card h-100 shadow-sm border-0 rounded-4 overflow-hidden tarjeta-habitacion"
           >
@@ -291,13 +276,15 @@
               src="assets/img/imgJardinH.jpeg"
               class="card-img-top imagen-tarjeta img-galeria-trigger"
               alt="Habitacion Jardin"
+              data-bs-toggle="modal"
+              data-bs-target="#modalFotos"
               data-galeria="habitacion-jardin"
             />
             <div class="card-body d-flex flex-column p-4">
               <div
                 class="d-flex justify-content-between align-items-start gap-2 mb-2"
               >
-                <h2 class="h5 fw-bold text-dark mb-0">Habitacion Jardin</h2>
+                <h2 class="h5 fw-bold text-dark mb-0">Habitación Jardin</h2>
                 <span class="fw-bold text-verde fs-6"
                   >$95<small class="text-muted fw-normal">/noche</small></span
                 >
@@ -336,7 +323,7 @@
                     type="button"
                     class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
                     data-bs-toggle="modal"
-                    data-bs-target="#modalGaleria"
+                    data-bs-target="#modalFotos"
                     data-galeria="habitacion-jardin"
                   >
                     <i class="fa-regular fa-images me-1"></i>Ver fotos
@@ -347,7 +334,6 @@
                     class="btn btn-outline-secondary rounded-pill btn-sm flex-fill"
                     data-bs-toggle="collapse"
                     data-bs-target="#detallesHabitacionJardin"
-                    aria-expanded="false"
                   >
                     Más detalles
                   </button>
@@ -366,22 +352,19 @@
       </div>
     </main>
 
-    <!-- Modal de Galerias -->
-    <div class="modal fade" id="modalFotos" tabindex="-1" aria-hidden="true">
+    <!-- Modal de Galeria-->
+    <div class="modal fade" id="modalFotos" tabindex="-1">
       <div class="modal-dialog modal-lg modal-dialog-centered">
-        <div class="modal-content rounded-4 border-0 overflow-hidden">
-          <div class="modal-header border-0 pb-2">
+        <div class="modal-content">
+          <div class="modal-header">
             <div>
-              <h5 class="modal-title fw-bold text-dark mb-0" id="tituloModal">
-                Galería de la Habitación
-              </h5>
+              <h5 class="modal-title" id="tituloModal">Galería</h5>
               <small class="text-muted" id="subtituloModal"></small>
             </div>
             <button
               type="button"
               class="btn-close"
               data-bs-dismiss="modal"
-              aria-label="Cerrar"
             ></button>
           </div>
 
@@ -395,43 +378,23 @@
                 data-bs-target="#carruselModal"
                 data-bs-slide="prev"
               >
-                <span
-                  class="carousel-control-prev-icon"
-                  aria-hidden="true"
-                ></span>
-                <span class="visually-hidden">Anterior</span>
+                <span class="carousel-control-prev-icon"></span>
               </button>
-
               <button
                 class="carousel-control-next"
                 type="button"
                 data-bs-target="#carruselModal"
                 data-bs-slide="next"
               >
-                <span
-                  class="carousel-control-next-icon"
-                  aria-hidden="true"
-                ></span>
-                <span class="visually-hidden">Siguiente</span>
+                <span class="carousel-control-next-icon"></span>
               </button>
             </div>
           </div>
 
-          <div class="modal-footer border-0 pt-3">
-            <button
-              type="button"
-              class="btn btn-outline-secondary rounded-pill px-4"
-              data-bs-dismiss="modal"
+          <div class="modal-footer">
+            <a href="reserva.html" id="btnReservarModal" class="btn btn-naranja"
+              >Reservar</a
             >
-              Cerrar
-            </button>
-            <a
-              href="reserva.html"
-              id="btnReservarModal"
-              class="btn btn-naranja rounded-pill px-4"
-            >
-              Reservar
-            </a>
           </div>
         </div>
       </div>
@@ -502,7 +465,7 @@
           </div>
 
           <!-- Contactanos -->
-             <div class="col-md-4">
+          <div class="col-md-4">
             <h5 class="fw-bold text-white mb-3">Información de Contacto</h5>
 
             <ul class="list-unstyled small text-light opacity-75 mb-0">
@@ -520,6 +483,7 @@
               </li>
             </ul>
           </div>
+        </div>
 
         <hr class="border-light border-opacity-25 my-4" />
 
