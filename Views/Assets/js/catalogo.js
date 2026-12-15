@@ -2,7 +2,7 @@ const galerias = {
   "suite-bosque": {
     titulo: "Suite Bosque",
     subtitulo: "$120 / noche · Vista al bosque",
-    reservaUrl: "reserva.html?habitacion=Suite%20Bosque",
+    reservaUrl: "reserva.html",
     fotos: [
       "Assets/img/card-SuiteInterior.jpg",
       "Assets/img/suite-bosque-2.jpg"
@@ -11,7 +11,7 @@ const galerias = {
   "bungalow-perezoso": {
     titulo: "Bungalow Perezoso",
     subtitulo: "$75 / noche · Entorno silvestre y privado",
-    reservaUrl: "reserva.html?habitacion=Bungalow%20Perezoso",
+    reservaUrl: "reserva.html",
     fotos: [
       "Assets/img/card-bongalow.jpg",
       "Assets/img/card-bongExterior.jpg"
@@ -20,7 +20,7 @@ const galerias = {
   "habitacion-jardin": {
     titulo: "Habitación Jardin",
     subtitulo: "$95 / noche · Vista hacia el jardín",
-    reservaUrl: "reserva.html?habitacion=Habitacion%20Jardin",
+    reservaUrl: "reserva.html",
     fotos: [
       "Assets/img/card-jardinI.jpeg",
       "Assets/img/jardin-2.jpg"
