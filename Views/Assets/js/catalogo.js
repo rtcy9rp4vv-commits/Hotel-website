@@ -5,7 +5,6 @@ const galerias = {
     reservaUrl: "reserva.html",
     fotos: [
       "Assets/img/card-suite-1.jpeg",
-      "Assets/img/card-suite-2.jpg",
       "Assets/img/card-suite-3.jpeg",
       "Assets/img/card-suite-4.jpeg"
     ]
@@ -16,7 +15,6 @@ const galerias = {
     reservaUrl: "reserva.html",
     fotos: [
       "Assets/img/card-bungalow-1.jpeg",
-      "Assets/img/card-bungalow-2.jpeg",
       "Assets/img/card-bungalow-3.jpeg",
       "Assets/img/card-bungalow-4.jpeg"
     ]
@@ -26,7 +24,6 @@ const galerias = {
     subtitulo: "$95 / noche · Vista hacia el jardín",
     reservaUrl: "reserva.html",
     fotos: [
-      "Assets/img/card-jardin-1.jpeg",
       "Assets/img/card-jardin-2.jpeg",
       "Assets/img/card-jardin-3.jpeg",
       "Assets/img/card-jardin-4.jpeg"
